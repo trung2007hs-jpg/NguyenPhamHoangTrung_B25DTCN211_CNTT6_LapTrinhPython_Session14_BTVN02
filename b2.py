@@ -12,6 +12,7 @@ total_points = 100
 def add_reward_points(current_points, points_earned):
     new_total = current_points + points_earned
     print("Đã cộng thêm", points_earned, "điểm.")
+    return new_total  # Trả về tổng điểm mới sau khi cộng dồn
 
 total_points = add_reward_points(total_points, 50)
 
